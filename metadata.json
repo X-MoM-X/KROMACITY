@@ -1,0 +1,7 @@
+{
+  "name": "KROMATICITY",
+  "description": "Real-time camera color picker that generates mood-based color palettes using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
